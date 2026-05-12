@@ -8,7 +8,7 @@ Telnyx Inference lets you call supported models through an OpenAI-compatible cli
 
 | Cookbook | What it covers |
 | --- | --- |
-| [First Chat Completion with Telnyx Inference](./Chat_completion_telnyx_inference.ipynb) | Install the OpenAI SDK, add a Telnyx API key, create a Telnyx-backed OpenAI client, send a first chat completion request, and try your own prompt. |
+| [First Chat Completion with Telnyx Inference](./01_Chat_completion_telnyx_inference.ipynb) | Install the OpenAI SDK, add a Telnyx API key, create a Telnyx-backed OpenAI client, send a first chat completion request, and try your own prompt. |
 | [Structured JSON Extraction with Telnyx Inference](./02_Structured_JSON_Extraction.ipynb) | Extract structured JSON from messy text such as support tickets, emails, leads, contracts, or incident reports using Telnyx Inference and an OpenAI-compatible client. |
 
 ## Getting Started
