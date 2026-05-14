@@ -10,6 +10,7 @@ Telnyx Inference lets you call supported models through an OpenAI-compatible cli
 | --- | --- |
 | [First Chat Completion with Telnyx Inference](./01_Chat_completion_telnyx_inference.ipynb) | Install the OpenAI SDK, add a Telnyx API key, create a Telnyx-backed OpenAI client, send a first chat completion request, and try your own prompt. |
 | [Structured JSON Extraction with Telnyx Inference](./02_Structured_JSON_Extraction.ipynb) | Extract structured JSON from messy text such as support tickets, emails, leads, contracts, or incident reports using Telnyx Inference and an OpenAI-compatible client. |
+| [RAG with Telnyx Inference](./03_RAG_Telnyx_Inference.ipynb) | Build a simple retrieval-augmented generation workflow: create a small knowledge base, generate embeddings, retrieve relevant documents, and answer questions with a Telnyx-hosted chat model grounded in retrieved context. |
 
 ## Getting Started
 
@@ -26,4 +27,4 @@ Telnyx Inference lets you call supported models through an OpenAI-compatible cli
 
 ## What's Next
 
-Future cookbooks can build on these flows with examples for streaming responses, model comparison, retrieval workflows, and application-specific inference patterns.
+Future cookbooks can build on these flows with examples for streaming responses, model comparison, vector database integrations, and application-specific inference patterns.
